@@ -3,7 +3,7 @@ ClimateSOS's experimental systems architecture is purpose-built to better unders
 
 To better understand that distributed synchronization problem under real-world conditions, constraints, and the systems' interconnectedness, ClimateSOS is built on distributed operating systems theory, which serves as an instantiation of a Universal Turing Machine. To better reflect natural or other feedback behavior, ClimateSOS is also designed to capture nonlinear dynamics.
 
-# Overview
+# Problem Scope
 For a full treatment of the problem scope, see the living source documentation [2030s Net Zero Playbook: bit.ly/NZpbk](https://bit.ly/NZpbk).
 
 The playbook frames the earliest plausible operational net-zero window as a constraint-mapped systems problem: clean growth must synchronize with deliverability, reliability replacement, fossil exit, finance, workforce mobilization, and biosphere restoration.
