@@ -7,7 +7,7 @@ To better understand that distributed synchronization problem under real-world c
 For a full treatment of the problem scope, see the living source documentation [2030s Net Zero Playbook: bit.ly/NZpbk](https://bit.ly/NZpbk) or the [PDF download](https://github.com/hsbay/ClimateSOS/blob/main/docs/reference/2030s_Net_Zero_Playbook.pdf).
 
 The playbook frames the earliest plausible operational net-zero window as a constraint-mapped systems problem: clean growth must synchronize with deliverability, reliability replacement, fossil exit, finance, workforce mobilization, and biosphere restoration.
-Introductionary Substack Essay: “[Why Net Zero Isn’t Moving Fast Enough—and What It Would Take to Reach It by the Late 2030s](https://safiume.substack.com/p/why-net-zero-isnt-moving-fast-enoughand).”
+Introductory Substack essay: “[Why Net Zero Isn’t Moving Fast Enough—and What It Would Take to Reach It by the Late 2030s](https://safiume.substack.com/p/why-net-zero-isnt-moving-fast-enoughand).”
 
 SF Climate Week 2026: [What is Net Zero ASAP? Talk](https://youtu.be/MQ05nDY-uho) and [Slides](https://www.linkedin.com/posts/safiume_what-is-net-zero-asap-talk-slides-ugcPost-7452106183810658304-qtn-)
 
